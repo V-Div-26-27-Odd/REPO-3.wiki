@@ -1,1 +1,42 @@
-1
+# 4.1 Establishing functions
+
+|SL.NO |Functions|
+|------|---------|
+|1|Moisture Detection|
+|2|Metallic property identification|
+|3|Automated material routing|
+|4|Identifying IOT Data|
+|5|Capacity and level Monitoring|
+
+## 4.2 FUNCTION TREE
+<img width="602" height="359" alt="ria1" src="https://github.com/user-attachments/assets/23a91b86-acdb-4755-bc3c-2aab3e1110cc" />
+
+## 4.3 Morphological chart
+<img width="752" height="226" alt="jhbjk" src="https://github.com/user-attachments/assets/47fd7b61-dd35-46a1-a384-1a1f76b3cc3b" />
+
+## 4.4 Concept Design
+**Design 1:**
+
+
+<img width="688" height="551" alt="ghgh" src="https://github.com/user-attachments/assets/82607c9a-2f89-46a2-a3ad-4e212fc32886" />
+
+**Design 2:**
+
+<img width="446" height="462" alt="vc" src="https://github.com/user-attachments/assets/89714279-28b6-4e76-bffc-83706e098c70" />
+
+
+**Design 3:**
+
+
+<img width="582" height="485" alt="jhj" src="https://github.com/user-attachments/assets/5ed3371b-3ae8-478c-b37d-e9a8b23338ba" />
+
+**Design 4:**
+
+<img width="451" height="482" alt="nv" src="https://github.com/user-attachments/assets/b57366ed-b6f9-4c05-a1c0-df3f5ada8ceb" />
+
+
+**Design 5:**
+
+
+<img width="175" height="541" alt="Picture7" src="https://github.com/user-attachments/assets/84f58310-efa1-4783-b2ef-1b6f5e19ac3b" />
+
