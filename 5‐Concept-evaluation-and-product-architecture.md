@@ -28,32 +28,37 @@
 ## 5.1 JUSTIFICATIONS FOR SCORE GIVEN 
 | Design No. | Objective | Score Allocated | Justification for the Score |
 | :---: | :--- | :---: | :--- |
-| **1** | Safety | +7 | The hopper and servo flap reduce direct contact with components hence |
-| | User friendly | -8 | The conveyor and camera needs more programming making it complex |
-| | Accuracy | +5 | IR sensor and ESP32Cam gives reasonable accuracy |
-| | Cost | 0 | Same cost as that of datum |
-| **2** | Safety | Datum | Considered as a reference |
-| | user friendly | Datum | Considered as a reference |
-| | Accuracy | Datum | Considered as a reference |
-| | Cost | Datum | Considered as a reference |
-| **3** | Safety | 0 | Sensors and machines have almost similar mechanism as of reference |
-| | user friendly | ++8 | Automatic detection makes the machine simple to operate |
-| | Accuracy | ++5 | FSR + Web cam provide better identification and measurement |
-| | Cost | -8 | The step belt, webcam, slider increases overall cost |
-| **4** | Safety | ++7 | Here the sensors are of no contact hence the safest option |
-| | user friendly| -8 | The star wheel mechanism needs more setup compared to reference |
-| | Accuracy | 0 | Proximity sensors provide accuracy similar to that of reference |
-| | Cost | +8 | The simple tray and basic camera keep the overall cost relatively low |
-| **5**| safety| -7| Comparatively more complex structure|
-| | user friendly| +8| easy movement of components|
-| | Accuracy| ++5| rotating disc make positioning easy |
-| | Cost| +8| affordable than the reference taken|
+| **1** | Automatic Segregation| 8 |It uses sensors and different type of mechancial mechanisms to identify and seperate different type of wastes. |
+| | Easily Recyclable | 7 | The proper segregation makes the collected materials easier to process and send for recycling, reducing the amount of mixed waste that goes to landfills. |
+| | Efficiency| 7 | It provides continuous movement of waste through each sorting stage which makes it efficient. it also maintains steady flow of waste and sorts quickly and systematically. |
+| | Cost |8| The capacitive and inductive sensors and the small side-pusher servos are all inexpensive, off-the-shelf parts, keeping overall build cost low despite having two sorting stations. |
+| **2** | Automatic Segregation| 6 | The operator manually touches each item to the moisture pad strip and sweeps it with the metal coil wand, giving some direct exposure to wet or sharp waste. |
+| | Easily Recyclable | 7 | It seperates waste into different categories such as wet,dry,metal and non metal which makes the collected materials easy to identify and recycle |
+| | Portability| 9| The whole bench is just a desk with a moisture pad strip, coil wand, and drop holes — no motors or conveyor — so it is light and easy to relocate. |
+| | Efficiency| 5 | It provides a systematic and organized way to inspect and identify waste and reduces inspection time.|
+| | Cost | 9 | Very low cost since the design avoids motors, conveyors, and servo actuators entirely — just a wand, a pad strip, and indicator LEDs. |
+| **3** | Automatic Segregation| 7 | The vibration and eccentric-weight motors sit beneath the chute, and the two trapdoors are the only moving parts near the item stream, keeping exposure fairly low, and this is how it segregates. |
+| | Easily Recyclable | 7 | Items are placed on the vibrating chute and automatically routed by Trapdoor 1 (moisture) and Trapdoor 2 (metal) as they travel, reduces mixing and contamination of recyclable waste which simplifies recycling. |
+| | Portability| 7| Skipping a full conveyor belt in favour of a vibrating chute keeps the structure lighter, though the vibration motor and eccentric weight still add some bulk. |
+| | Efficiency| 6 | Uses standard servo-driven trapdoors, but the eccentric-weight vibration mechanism itself is a more custom which helps in efficiency. |
+| | Cost | 7 | Cheaper than a full conveyor system since it only needs a vibration motor and two trapdoor servos, though the eccentric-weight assembly adds some cost. |
+| **4** | Automatic Segregation| 5 | It segregates waste based on size through the rotating drum which allows the smaller particles to pass through the perforations while larger waste continues forward. |
+| | Easily Recyclable | 6| It separates waste into different categories using a rotating cylindrical screen with different sized openings. |
+| | Portability| 4| The drum, its support rollers, and driven frame make this the bulkiest and least portable design of the five. |
+| | Efficiency| 6 |Uses standard servo-driven trapdoors, but the eccentric-weight vibration mechanism itself is a more custom which helps in efficiency. |
+| | Cost | 5 | Higher cost due to the drum shell, driven support rollers, and the motor needed to rotate the whole assembly. |
+| **5** | Automatic Segregation| 7 | Items fall by gravity through an enclosed vertical tower, so apart from the two servo flaps there are few exposed moving parts near the operator, which helps in automatic segregation. |
+| | Easily Recyclable | 6| It separates waste into different categories such as wet, dry, metal and non-metal which makes the collected materials easy to identify and recycle. |
+| | Portability| 5| The tall vertical stack keeps the floor footprint small, but its height makes the unit awkward to move or fit into a low space. |
+| | Efficiency| 7| Uses standard moisture sensor pins, an inductive metal sensor, and two servo flaps — all well-documented, easy-to-source components, which makes it efficient. |
+| | Cost | 6 | Avoiding a conveyor motor keeps cost down, but two sensor stages and two servo flaps stacked vertically still add up to a moderate build cost. |
 ---
 
 
 ## 5.2 SELECTED DESIGN
 
-<img width="800" height="500" alt="design 5" src="https://github.com/user-attachments/assets/1b01a42c-29fc-47c3-8d86-28635e457a24" />
+<img width="688" height="551" alt="ghgh" src="https://github.com/user-attachments/assets/879245ac-b0ae-48e3-b8a2-52524274613f" />
+
 
 MECHANISMS
 * Components are fed from hopper using DC geared motor
