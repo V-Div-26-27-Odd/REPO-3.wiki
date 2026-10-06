@@ -38,47 +38,44 @@ A waste collection facility currently separates incoming waste into wet and dry 
 |05|Does the machine offer a user-friendly experience? | The overall operation of the machine is simple|
 
 
-#  3.3 Identifying Client's Objective
+## 3.3 Identifying Client's Objective
 
 |SL NO|OBJECTIVE|
 |-----|---------| 
-|01|It should be automatic|
-|02|It should be portable|
-|03|It should be user-friendly|
-|04|It should achieve accurate sorting|
-|05|It should include safety measures|
+|01|automatic segregation|
+|02|it should easily recycle waste|
+|03|It should be efficient|
+|04|It should be cost effective|
+|05|It should be portable|
 
-# PROBLEM DEFINITION VERSION 1.1
+**PROBLEM DEFINITION VERSION 1.1**
+A waste collection facility currently sorts incoming waste manually into wet and dry categories, and further separates the dry waste into metal and non-metal items automatically. Because manual sorting is slow and inconsistent as waste volumes grow, the facility wishes to go for automating waste segregation which also makes it easier for recycling the wet waste. The objective is to design a machine that automatically segregates waste first into wet and dry categories, and then classifies the dry fraction into metal and non-metal groups, thereby reducing manual effort and improving sorting accuracy which makes it more efficient than normal manual handling. It is cost effective which makes it affordable to everyone.it is portable.
 
-Design a sorting machine which is automatic, user friendly and portable. The machine should be designed such that it can achieve accurate sorting. 
-
-#  3.4 Identify constraints
+## 3.4 Identify constraints
 
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
-|1| Size of the machine should be around 50cm*50cm*60cm|
+|1| Size of the machine should be around 4*3*2 feet|
 |2| It should be built under Rs.8000|
 |3| Machine weight should be designed to handle maximum load of motor and conveyor||
 |4| Voltage and the range of components should be within safe limits|
 
 
-# PROBLEM DEFINITION VERSION 1.2
-
-Design a sorting machine which is automatic, user friendly and portable. The machine should be designed such that it can achieve accurate sorting. 
+**PROBLEM DEFINITION VERSION 1.2**
+A waste collection facility currently sorts incoming waste manually into wet and dry categories, and further separates the dry waste into metal and non-metal items automatically. Because manual sorting is slow and inconsistent as waste volumes grow, the facility wishes to go for automating waste segregation which also makes it easier for recycling the wet waste. The objective is to design a machine that automatically segregates waste first into wet and dry categories, and then classifies the dry fraction into metal and non-metal groups, thereby reducing manual effort and improving sorting accuracy which makes it more efficient than normal manual handling. It is cost effective which makes it affordable to everyone.it is portable.
 The machine should be designed within a limited budget, within a compact size and weight range.
 
 ## 3.5 Establish Functions
 
 |SL.NO|Functions|
 |-----|---------|
-|1|Moving objects with help of suitable means||
-|2|Process indication is done with help of LED/Buzzer/LCD|
-|3| Count number of components|
-|4|Measure values of components and sort accordingly|
-|5| Detect unidentified items|
+|1|it should detect moisture|
+|2|it should have metallic property identification|
+|3| it should have automated material routing|
+|4|it should have real time iotdata|
+|5| capacity and level monitoring|
 
-# PROBLEM DEFINITION VERSION 1.3
+**PROBLEM DEFINITION VERSION 1.3**
+A waste collection facility currently sorts incoming waste manually into wet and dry categories, and further separates the dry waste into metal and non-metal items automatically. Because manual sorting is slow and inconsistent as waste volumes grow, the facility wishes to go for automating waste segregation which also makes it easier for recycling the wet waste. The objective is to design a machine that automatically segregates waste first into wet and dry categories, and then classifies the dry fraction into metal and non-metal groups, thereby reducing manual effort and improving sorting accuracy which makes it more efficient than normal manual handling. It is cost effective which makes it affordable to everyone.it is portable. the  functions of this sorting machine is moisture detection, it also has metallic property identification.other major functions is automated material routing,real time iot data and capacity and level monitoring. The machine should be designed within a limited budget, within a compact size and weight range.
 
-Design a sorting machine which is automatic, user friendly and portable. The machine should be designed such that it can achieve accurate sorting. 
-The machine should be designed within a limited budget, within a compact size and weight range. The machine should move objects using suitable means, indicate the process using suitable indicators, count the number of components, measure their value and detect unidentified items.
 
