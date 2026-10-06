@@ -61,57 +61,52 @@
 
 
 MECHANISMS
-* Components are fed from hopper using DC geared motor
-* Sensor detects each component and sends signal
-* Camera identifies the component type
-* Rotating disc rotates and position the object at correct place using stepper motor
-* Components falls into respective bin using servo flap
+* Items are fed from the infeed hopper onto the conveyor belt, which carries them one by one toward the sensor stations.
+* The capacitive moisture sensor, mounted on a gantry over the belt, checks each item and sends a wet or dry signal to the microcontroller.
+* If the item is wet, the microcontroller activates the servo motor, and the side pusher shoves the item off the belt into the wet bin.
+* Dry items continue along the belt to the second gantry, where the inductive sensor detects whether the item is metal.
+* If the item is metal, a second servo-driven side pusher moves it off the belt into the metal bin.
+* Items that are dry and non-metal are swept off by the non-metal scraper at the end of the belt and sent to the final item drop.
+* The final item drop guide directs these non-metal items into the last bin, so every item ends up in one of three bins: wet, metal or non-metal.
 
 
 ## 5.3 PRODUCT ARCHITECTURE
 
 ## FUNCTION CLUSTERING
-<img width="500" height="500" alt="Screenshot 2026-10-05 002733" src="https://github.com/user-attachments/assets/a7f825e1-9647-4189-bcd0-bdad3e3bf62e" />
 
+<img width="888" height="525" alt="image" src="https://github.com/user-attachments/assets/9987a437-ba90-4d06-92d9-5f2ddb15d288" />
 
 ## Subsystem List
 
 | SL.# No. | Subsystem |
 | :---: | :--- |
-| 1 | Handling unit |
-| 2 | Sensing and computing unit |
-| 3 | Sorting unit |
-| 4 | Storage unit |
+| 1 | Handling and Sorting Unit |
+| 2 | Sensing and Control Unit |
+| 3 | Storage Unit |
 
 ---
 
 ## 5.4 INTERACTION BETWEEN SUBSYSTEMS
 
-### Subsystem 1: Handling Unit
-| Interaction Type | Subsystem 2 (Sensing & Computing) | Subsystem 3 (Sorting) | Interaction Details |
+### Subsystem 1: Handling and Sorting Unit
+| Interaction Type | Subsystem 2 (Sensing & Control) | Subsystem 3 (Storage) | Interaction Details|
 | :--- | :---: | :---: | :--- |
-| **Spatial** | yes | - | Components moves to sensing unit |
-| **Data** | - | - | |
-| **Material** | yes | - | Metals/semiconductor interacts with sensors |
+| **Spatial** | yes | - | The wastes need to be sensed and segregated and then collected in individual baskets, for appropriate collection, spacing needs to be considered. |
+| **Data** | - | - | No data transferred |
+| **Material** | -| yes | material or type of material to be considered while collecting separately after sensing |
 
-### Subsystem 2: Sensing and Computing Unit
-| Interaction Type | Subsystem 1 (Handling) | Subsystem 3 (Sorting) | Interaction Details |
+
+### Subsystem 2: Sensing and Control Unit
+| Interaction Type | Subsystem 1 (Sensing & Control) | Subsystem 3 (Storage) | Interaction Details |
 | :--- | :---: | :---: | :--- |
-| **Spatial** | - | - | |
-| **Data** | yes | yes | Sensing unit sends signal to control handling |
-| **Material** | - | yes | Sensing unit sends component category to sorting |
+| **Spatial** | - | yes| According to sorted wastes ,they have to collected separately.|
+| **Data** | - | yes | The sorted wastes types to be considered while collecting. |
+| **Material** | - | yes | Material or type of the waste effects collection unit based on sorting unit. |
 
-### Subsystem 3: Sorting Unit
-| Interaction Type | Subsystem 1 (Handling) | Subsystem 2 (Sensing & Computing) | Interaction Details |
+### Subsystem 3: Storage Unit
+| Interaction Type | Subsystem 1 (Sensing & Control) | Subsystem 2 (Sensing & Control) | Interaction Details |
 | :--- | :---: | :---: | :--- |
-| **Spatial** | - | - | No direct contact between sorting and handling units |
-| **Data** | - | - | No direct reverse interaction is required |
-| **Material** | - | - | |
-
-### Subsystem 4: Storage Unit
-| Interaction Type | Subsystem 1 (Handling) | Subsystem 2 (Sensing & Computing) | Subsystem 3 (Sorting) | Interaction Details |
-| :--- | :---: | :---: | :---: | :--- |
-| **Spatial** | - | - | yes | Positioned directly beneath or adjacent to sorting flaps/chutes |
-| **Data** | - | - | - | No direct reverse data signal required |
-| **Material** | - | - | yes | Receives and holds segregated components from the sorting unit |
+| **Spatial** | - | -yes| Ample space is required from handling unit to sense or detect wastes properly. |
+| **Data** | yes| - | Data is transferred from sensing or detecting unit for the wastes to be sorted. |
+| **Material** | yes | - | Material or type of wastes from sense or detecting unit will affect the sorting process. |
 
