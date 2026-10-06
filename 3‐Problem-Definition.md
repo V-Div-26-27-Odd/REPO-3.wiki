@@ -55,7 +55,7 @@ A waste collection facility currently sorts incoming waste manually into wet and
 
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
-|1| Size of the machine should be around 4*3*2 feet|
+|1| Size of the machine should be around 4feet*3feet*2 feet|
 |2| It should be built under Rs.8000|
 |3| Machine weight should be designed to handle maximum load of motor and conveyor||
 |4| Voltage and the range of components should be within safe limits|
