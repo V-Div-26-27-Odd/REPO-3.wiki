@@ -29,7 +29,7 @@
  
 <img width="1222" height="772" alt="image" src="https://github.com/user-attachments/assets/a1b1d9fd-c5e8-4994-b62d-a234c27f9076" />
 
-* Controller: a Delta PLC (the box in the photo looks like a compact DVP-series unit), which typically runs on 24 V DC.
+* Controller: a Delta PLC, which typically runs on 24 V DC.
 * Sensors: two threaded inductive proximity sensors (typically M12 to M18, 4 to 8 mm range, 10 to 30 V DC) are mounted above the belt, and one shows a red LED indicator.
 * Rack and Pinion mechanism: two small brushed DC gear motors (typically 12 V or 24 V, about 0.2 to 0.5 A no load) turn plastic pinions that slide plastic racks across the belt and push items off the side into the bins.
 * Belt and controls: a black rubber belt driven by a third DC gear motor, small limit switches beside the racks, and green and red illuminated push buttons at the front.
