@@ -2,14 +2,15 @@
 
 ## **What our machine does?**
 
-* Our machine automatically separates waste into wet, dry, metal and non-metal items, assisting manual sorting.
-* A conveyor belt carries items from the input hopper to the sensor stations. 
-* A moisture sensor first reads the item's surface conductivity or capacitance and reports it as wet or dry. 
-* Wet items are sent out first, because moisture can damage the metal detection sensor or distort its readings.
-* The remaining dry items then pass the metal detector, which splits them into metal and non-metal. 
-* The microcontroller reads the sensor outputs and triggers the correct gate or actuator using the programmed logic.
-* An emergency stop switch cuts power to all motors and actuators in case of a jam or hazard.
-
+* Our machine is a conveyor-based prototype that automatically sorts waste into three bins (wet, metal and non-metal), assisting manual sorting.
+* A 12 V DC geared motor (about 60 rpm), driven through an L298N motor driver, moves a rubber belt that carries items from the input hopper to the two sensor stations.
+* An IR obstacle sensor (FC-51) at the hopper exit detects each item and tells the ESP32 to start tracking it.
+* An HL-69 moisture sensor (read through its LM393 comparator module) measures the item’s surface conductivity and reports it as wet or dry.
+* Wet items are removed first. An MG996R servo (6 V) drives a slider-crank pusher with a 100 mm stroke that slides the item off the belt into the green box fixed to the frame side. Removing them first keeps wet waste from dirtying the belt and sensing tray, and from giving false readings at the metal stage.
+* Dry items continue to the end of the belt and drop into the sensing chamber. An LJ18A3-8-Z/BX inductive proximity sensor (M18, 8 mm range, 12 V, NPN output) under the tray detects whether the item is metal.
+* A second MG996R servo tilts the tray by 30°, so metal slides into the metal box on one side and non-metal into the non-metal box on the other.
+* An ESP32 DevKit (3.3 V logic) reads all three sensors and controls the pusher servo, the tray servo and the belt motor using the programmed sequence. An optocoupler (or voltage divider) protects its input from the sensor’s 12 V output.
+* A 12 V, 5 A DC adaptor powers the machine, with a 12 V to 6 V buck converter (XL4015, 5 A) for the two servos. An emergency stop switch (a normally-closed push button) in the 12 V line cuts power to everything in case of a jam or hazard.
 
 ## **Why we're building it?**
 * Facilities that sort waste by hand find it slow and error-prone, and the problem gets worse as waste volumes grow.
