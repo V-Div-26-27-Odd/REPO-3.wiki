@@ -21,7 +21,7 @@
 * The ESP32 firmware is written as a simple state machine, so new sorting categories (for example plastic or paper using a camera) can be added later without rebuilding the hardware.
 
 
-Existing products in market
+## Existing similar projects (reference prototypes)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### **1. Arduino-based dry, wet and metal waste segregator**
 <img width="300" height="300" alt="1st model" src="https://github.com/user-attachments/assets/1c4f8a74-82c1-4ead-bd15-46fa68ebbfde" />
