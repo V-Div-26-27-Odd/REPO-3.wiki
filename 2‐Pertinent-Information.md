@@ -49,7 +49,7 @@
 * Limitations : it only separates colours, works only with light cubes, runs on batteries, and uses a small plastic servo arm. 
 * Reference : https://www.youtube.com/shorts/HdYP6mvLWew
 
-### `3.Servo-diverter wet / dry waste sorter (cardboard prototype)`
+### 3.Servo-diverter wet / dry waste sorter (cardboard prototype)
 <img width="1118" height="1407" alt="image" src="https://github.com/user-attachments/assets/a48090df-25ca-47f4-af53-16e2300890b6" />
 
 
