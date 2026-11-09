@@ -1,21 +1,21 @@
-**Electronic components sorting machine**
+# **Electronic components sorting machine**
 
-**What our machine does?**
+## **What our machine does?**
 
-*Our machine automatically separates waste into wet, dry, metal and non-metal items, replacing manual sorting.
-*A conveyor belt carries items from the input hopper to the sensor stations. 
-*A moisture sensor first reads the item's surface conductivity or capacitance and reports it as wet or dry. 
-*Wet items are sent out first, because moisture can damage the metal detection sensor or distort its readings.
-*The remaining dry items then pass the metal detector, which splits them into metal and non-metal. 
-*The microcontroller reads the sensor outputs and triggers the correct gate or actuator using the programmed logic.
-*An emergency stop switch cuts power to all motors and actuators in case of a jam or hazard.
+* Our machine automatically separates waste into wet, dry, metal and non-metal items, replacing manual sorting.
+* A conveyor belt carries items from the input hopper to the sensor stations. 
+* A moisture sensor first reads the item's surface conductivity or capacitance and reports it as wet or dry. 
+* Wet items are sent out first, because moisture can damage the metal detection sensor or distort its readings.
+* The remaining dry items then pass the metal detector, which splits them into metal and non-metal. 
+* The microcontroller reads the sensor outputs and triggers the correct gate or actuator using the programmed logic.
+* An emergency stop switch cuts power to all motors and actuators in case of a jam or hazard.
 
 
-**Why we're building it?**
-*Facilities that sort waste by hand find it slow and error-prone, and the problem gets worse as waste volumes grow.
-*We want a faster, more consistent, less labour-intensive alternative.
-*The machine is aimed at places like fruit vendors, small-scale farms and supermarkets, so it has to be affordable.
-*That is why we use a lightweight, low-cost frame, a cheap microcontroller and basic sensors.
+## **Why we're building it?**
+* Facilities that sort waste by hand find it slow and error-prone, and the problem gets worse as waste volumes grow.
+* We want a faster, more consistent, less labour-intensive alternative.
+* The machine is aimed at places like fruit vendors, small-scale farms and supermarkets, so it has to be affordable.
+* That is why we use a lightweight, low-cost frame, a cheap microcontroller and basic sensors.
 * We are also designing the sorting logic so it can later be expanded to more waste categories, and sorting speed matters because it sets how practical the machine is. Our constraints are a limited item size and weight range, a compact footprint, enclosed wiring and moving parts for safety, and the fact that humidity limits moisture-sensor accuracy and mixed-material items can be misclassified.
 
 
