@@ -46,7 +46,7 @@
 
 ### **3. Metal and Non-metal segregating machine** 
 
- ![alt text](image.png)
+ ![](image.png)
 * Controller: a Delta PLC (the box in the photo looks like a compact DVP-series unit), which typically runs on 24 V DC.
 * Sensors: two threaded inductive proximity sensors (typically M12 to M18, 4 to 8 mm range, 10 to 30 V DC) are mounted above the belt, and one shows a red LED indicator.
 * Rack and Pinion mechanism: two small brushed DC gear motors (typically 12 V or 24 V, about 0.2 to 0.5 A no load) turn plastic pinions that slide plastic racks across the belt and push items off the side into the bins.
