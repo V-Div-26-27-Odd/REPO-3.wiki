@@ -1,4 +1,4 @@
-# **Electronic components sorting machine**
+# **Automatic Waste Sorting Machine (wet/dry and metal/non-metal)**
 
 ## **What our machine does?**
 
