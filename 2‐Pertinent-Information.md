@@ -33,7 +33,7 @@
 * Sensors: two threaded inductive proximity sensors (typically M12 to M18, 4 to 8 mm range, 10 to 30 V DC) are mounted above the belt, and one shows a red LED indicator.
 * Rack and Pinion mechanism: two small brushed DC gear motors (typically 12 V or 24 V, about 0.2 to 0.5 A no load) turn plastic pinions that slide plastic racks across the belt and push items off the side into the bins.
 * Belt and controls: a black rubber belt driven by a third DC gear motor, small limit switches beside the racks, and green and red illuminated push buttons at the front.
-* Limitations (our assessment): it sorts only metal and non-metal (no moisture stage), plastic gears can strip in a jam, and the PLC makes it costly and bulky compared with our ESP32 design.
+* Limitations : it sorts only metal and non-metal (no moisture stage), plastic gears can strip in a jam, and the PLC makes it costly and bulky compared to ESP32.
 * Link : https://youtu.be/YkioYSAUydg?si=-AKmTG72T5blhiXY
 
 ### 2. Servo-arm colour-sorting machine
