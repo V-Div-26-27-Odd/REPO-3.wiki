@@ -1,8 +1,8 @@
-## PUGH CHART
+# PUGH CHART
 ## Assign Weights to the Objectives
 
 | Objectives | Weights |
-| :--- | :---: |
+| :---: | --- |
 | Automatic Segregation| 8 |
 | Easily Recyclable | 7 |
 | Portability | 8 |
@@ -72,11 +72,11 @@ MECHANISMS
 
 ## 5.3 PRODUCT ARCHITECTURE
 
-## FUNCTION CLUSTERING
+### FUNCTION CLUSTERING
 
 <img width="888" height="525" alt="image" src="https://github.com/user-attachments/assets/9987a437-ba90-4d06-92d9-5f2ddb15d288" />
 
-## Subsystem List
+### Subsystem List
 
 | SL.# No. | Subsystem |
 | :---: | :--- |
