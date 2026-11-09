@@ -34,7 +34,7 @@
 * Rack and Pinion mechanism: two small brushed DC gear motors (typically 12 V or 24 V, about 0.2 to 0.5 A no load) turn plastic pinions that slide plastic racks across the belt and push items off the side into the bins.
 * Belt and controls: a black rubber belt driven by a third DC gear motor, small limit switches beside the racks, and green and red illuminated push buttons at the front.
 * Limitations : it sorts only metal and non-metal (no moisture stage), plastic gears can strip in a jam, and the PLC makes it costly and bulky compared to ESP32.
-* Link : https://youtu.be/YkioYSAUydg?si=-AKmTG72T5blhiXY
+* Reference : https://youtu.be/YkioYSAUydg?si=-AKmTG72T5blhiXY
 
 ### 2. Servo-arm colour-sorting machine
 
@@ -47,6 +47,18 @@
 * A yellow DC gear motor (3 to 6 V, 0.15 to 0.25 A ) at the far end turns the belt roller.
 * A blue micro servo (SG90-type: 4.8 to 6 V, about 1.8 kg·cm, about 0.65 A if stalled) swings a long white arm across the belt. The arm sweeps the cube sideways into the red bin. Only one arm is visible, so I can’t tell how the green and blue bins are served.
 * Limitations : it only separates colours, works only with light cubes, runs on batteries, and uses a small plastic servo arm. 
-Link : https://www.youtube.com/shorts/HdYP6mvLWew
+* Reference : https://www.youtube.com/shorts/HdYP6mvLWew
+
+### `3.Servo-diverter wet / dry waste sorter (cardboard prototype)`
+<img width="1118" height="1407" alt="image" src="https://github.com/user-attachments/assets/a48090df-25ca-47f4-af53-16e2300890b6" />
+
+
+* It is a cardboard prototype with a green WET WASTE bin and a blue DRY WASTE bin. The sample item in the photo is a crumpled paper ball, which counts as dry.
+* Item detection: HC-SR04-type ultrasonic sensor ( 5 V, draws about 15 mA and has a 2 to 400 cm range). 
+* Wet/dry sensing: HL-69 moisture sensor (0 to 4 V)
+* Actuator: a blue micro servo with a white horn (SG90-type: 4.8 to 6 V, about 0.65 A ) sits on the right side. It swings the cardboard funnel and chute so the item slides by gravity into the right bin, which is a diverter-gate.
+* Controller and wiring: jumper wires run off to the left side. Arduino-Uno board is used.
+* Limitations : one item at a time, no conveyor, a cardboard frame, only two categories and no metal stage. 
+* Reference : https://www.youtube.com/shorts/rscxGMS2caM
 
 
