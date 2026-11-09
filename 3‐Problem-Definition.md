@@ -1,9 +1,9 @@
-Need statement:
+<mark>Need statement:</mark>
 
 # Sorting Machine
 A waste collection facility currently separates incoming waste into wet and dry categories, and further sorts the dry waste into metal and non-metal, entirely by hand. Because manual segregation is time-consuming and prone to error as waste volumes increase, the facility wishes to go for automating this sorting process.
 
-#  3.1 QUESTION AND ANSWER
+## `3.1 QUESTION AND ANSWER`
 |SL NO|QUESTION|ANSWER|OBJECTIVE/FUNCTION/CONSTRAINT|
 |------------|------------|------------|------------|
 |01|What is the purpose of this machine?|It can automatically segregate wet,dry ,metal and non-metal items.| Objective|
@@ -28,7 +28,7 @@ A waste collection facility currently separates incoming waste into wet and dry 
 |20|Why does sorting speed matter in this project ?|It determines the machine's throughput and tells how practical it is for use.|Objective|
 
 
-#  3.2 BASIC SURVEY AND REQUIREMENT
+## `3.2 BASIC SURVEY AND REQUIREMENT`
 |SL NO| Observation from Surveys |Requirements|
 |------|-------|----------|
 |01|Weight of Machine| 2-5kg, so it is portable|
@@ -38,7 +38,7 @@ A waste collection facility currently separates incoming waste into wet and dry 
 |05|Does the machine offer a user-friendly experience? | The overall operation of the machine is simple|
 
 
-## 3.3 Identifying Client's Objective
+## `3.3 Identifying Client's Objective`
 
 |SL NO|OBJECTIVE|
 |-----|---------| 
@@ -51,7 +51,7 @@ A waste collection facility currently separates incoming waste into wet and dry 
 **PROBLEM DEFINITION VERSION 1.1**
 A waste collection facility currently sorts incoming waste manually into wet and dry categories, and further separates the dry waste into metal and non-metal items automatically. Because manual sorting is slow and inconsistent as waste volumes grow, the facility wishes to go for automating waste segregation which also makes it easier for recycling the wet waste. The objective is to design a machine that automatically segregates waste first into wet and dry categories, and then classifies the dry fraction into metal and non-metal groups, thereby reducing manual effort and improving sorting accuracy which makes it more efficient than normal manual handling. It is cost effective which makes it affordable to everyone.it is portable.
 
-## 3.4 Identify constraints
+## `3.4 Identify constraints`
 
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
@@ -65,7 +65,7 @@ A waste collection facility currently sorts incoming waste manually into wet and
 A waste collection facility currently sorts incoming waste manually into wet and dry categories, and further separates the dry waste into metal and non-metal items automatically. Because manual sorting is slow and inconsistent as waste volumes grow, the facility wishes to go for automating waste segregation which also makes it easier for recycling the wet waste. The objective is to design a machine that automatically segregates waste first into wet and dry categories, and then classifies the dry fraction into metal and non-metal groups, thereby reducing manual effort and improving sorting accuracy which makes it more efficient than normal manual handling. It is cost effective which makes it affordable to everyone.it is portable.
 The machine should be designed within a limited budget, within a compact size and weight range.
 
-## 3.5 Establish Functions
+## `3.5 Establish Functions`
 
 |SL.NO|Functions|
 |-----|---------|
