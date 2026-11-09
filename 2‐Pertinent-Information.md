@@ -13,11 +13,12 @@
 * A 12 V, 5 A DC adaptor powers the machine, with a 12 V to 6 V buck converter (XL4015, 5 A) for the two servos. An emergency stop switch (a normally-closed push button) in the 12 V line cuts power to everything in case of a jam or hazard.
 
 ## **Why we're building it?**
-* Facilities that sort waste by hand find it slow and error-prone, and the problem gets worse as waste volumes grow.
-* We want a faster, more consistent, less labour-intensive alternative.
-* The machine is aimed at places like fruit vendors, small-scale farms and supermarkets, so it has to be affordable.
-* That is why we use a lightweight, low-cost frame, a cheap microcontroller and basic sensors.
-* We are also designing the sorting logic so it can later be expanded to more waste categories, and sorting speed matters because it sets how practical the machine is. Our constraints are a limited item size and weight range, a compact footprint, enclosed wiring and moving parts for safety, and the fact that humidity limits moisture-sensor accuracy and mixed-material items can be misclassified.
+* Sorting mixed waste by hand is slow, repetitive and unpleasant. At places like fruit vendors, small farms and supermarkets, the person doing it also has to handle wet, dirty items.
+* We are building a low-cost conveyor machine that sorts items into wet, metal and non-metal bins automatically, so the person only has to load the hopper and empty the bins.
+* It is aimed at small operators, so every part is chosen to be cheap and easy to replace. It uses an ESP32 DevKit controller, an HL-69 moisture sensor, an LJ18A3-8-Z/BX inductive sensor, an FC-51 IR sensor and two MG996R servos, and the cost target is to stay under ₹8,000.
+* The frame is aluminum which keeps the machine light and easy to build in Thinkering Lab 1.
+* Wet waste is common at fruit vendors and farms, and metal (cans, foil) is more common at supermarkets. Doing both stages in one machine lets it serve all three.
+* The ESP32 firmware is written as a simple state machine, so new sorting categories (for example plastic or paper using a camera) can be added later without rebuilding the hardware.
 
 
 Existing products in market
