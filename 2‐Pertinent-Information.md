@@ -2,7 +2,7 @@
 
 ## **What our machine does?**
 
-* Our machine automatically separates waste into wet, dry, metal and non-metal items, replacing manual sorting.
+* Our machine automatically separates waste into wet, dry, metal and non-metal items, assisting manual sorting.
 * A conveyor belt carries items from the input hopper to the sensor stations. 
 * A moisture sensor first reads the item's surface conductivity or capacitance and reports it as wet or dry. 
 * Wet items are sent out first, because moisture can damage the metal detection sensor or distort its readings.
