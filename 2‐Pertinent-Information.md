@@ -57,7 +57,7 @@
 * Item detection: HC-SR04-type ultrasonic sensor ( 5 V, draws about 15 mA and has a 2 to 400 cm range). 
 * Wet/dry sensing: HL-69 moisture sensor (0 to 4 V)
 * Actuator: a blue micro servo with a white horn (SG90-type: 4.8 to 6 V, about 0.65 A ) sits on the right side. It swings the cardboard funnel and chute so the item slides by gravity into the right bin, which is a diverter-gate.
-* Controller and wiring: jumper wires run off to the left side. Arduino-Uno board is used.
+* Controller : Arduino-Uno board is used.
 * Limitations : one item at a time, no conveyor, a cardboard frame, only two categories and no metal stage. 
 * Reference : https://www.youtube.com/shorts/rscxGMS2caM
 
