@@ -21,7 +21,7 @@
 
 Existing products in market
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-**1. Arduino-based dry, wet and metal waste segregator**
+### **1. Arduino-based dry, wet and metal waste segregator**
 <img width="300" height="300" alt="1st model" src="https://github.com/user-attachments/assets/1c4f8a74-82c1-4ead-bd15-46fa68ebbfde" />
 
 
@@ -32,7 +32,7 @@ Existing products in market
 * It runs on a lithium-ion battery in a battery case, and the frame is made from board sheet and a plastic bottle. 
 
 
-**2. Automatic waste sorting machine (three-category sorter)**
+### **2. Automatic waste sorting machine (three-category sorter)**
 
 <img width="300" height="300" alt="DIY Waste Sorting Machine Infographic" src="https://github.com/user-attachments/assets/16f8c424-2bee-400c-afa8-4f10882df628" />
 
