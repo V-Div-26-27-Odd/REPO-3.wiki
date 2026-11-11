@@ -1,7 +1,7 @@
 <mark>Need statement:</mark>
 
 # Sorting Machine
-A waste collection facility currently separates incoming waste into wet and dry categories, and further sorts the dry waste into metal and non-metal, entirely by hand. Because manual segregation is time-consuming and prone to error as waste volumes increase, the facility wishes to go for automating this sorting process.
+A sorting machine is an automated or semi-automated device that separates, classifies, or routes items (such as packages, produce, grains, or currency) based on specific criteria like size, weight, color, shape, or destination.
 
 ## `3.1 QUESTION AND ANSWER`
 |SL NO|QUESTION|ANSWER|OBJECTIVE/FUNCTION/CONSTRAINT|
