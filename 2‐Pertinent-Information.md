@@ -27,7 +27,8 @@
 ### **1. Metal and Non-metal segregating machine** 
 
  
-<img width="1222" height="772" alt="image" src="https://github.com/user-attachments/assets/a1b1d9fd-c5e8-4994-b62d-a234c27f9076" />
+<img width="1581" height="995" alt="image" src="https://github.com/user-attachments/assets/c93a09b4-e682-4437-a9a9-da5620340780" />
+
 
 * Controller: a Delta PLC, which typically runs on 24 V DC.
 * Sensors: two threaded inductive proximity sensors (typically M12 to M18, 4 to 8 mm range, 10 to 30 V DC) are mounted above the belt, and one shows a red LED indicator.
