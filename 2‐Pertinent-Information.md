@@ -39,7 +39,8 @@
 
 ### 2. Servo-arm colour-sorting machine
 
-<img width="443" height="602" alt="image" src="https://github.com/user-attachments/assets/c045c419-56e4-486a-8e7f-d98b10eb02d0" />
+<img width="1199" height="1312" alt="image" src="https://github.com/user-attachments/assets/51e0f0e1-32f4-42dc-a5f2-3e89699b8483" />
+
 
 
 * It is a sorter made from laser-cut plywood with finger joints. Three colour-matched bins (green, blue, red) sit around a black belt. Coloured cubes land in the bin of their own colour.
