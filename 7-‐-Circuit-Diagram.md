@@ -1,2 +1,3 @@
-<img width="2774" height="1786" alt="image" src="https://github.com/user-attachments/assets/51ef3471-ab4b-4ef5-9033-0249a1325f1e" />
-<img width="1604" height="981" alt="image" src="https://github.com/user-attachments/assets/13e7415d-d11c-4a04-a0b8-4008911f648e" />
+
+<img width="1536" height="1024" alt="WhatsApp Image 2026-11-12 at 9 42 43 AM" src="https://github.com/user-attachments/assets/a1dd1206-55af-4ccd-902a-0a980fbc3bd9" />
+
