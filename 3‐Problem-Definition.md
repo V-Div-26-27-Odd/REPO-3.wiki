@@ -42,9 +42,9 @@ A sorting machine is an automated or semi-automated device that separates, class
 
 |SL NO|OBJECTIVE|
 |-----|---------| 
-|01|automatic segregation|
-|02|it should easily recycle waste|
-|03|It should be efficient|
+|01|Automatic segregation|
+|02|It should easily recycle waste|
+|03|It should be efficient (i.e faster than manual sorting)|
 |04|It should be cost effective|
 |05|It should be portable|
 
@@ -55,7 +55,7 @@ Develop an automatic, easy-to-use and portable machine that sorts waste accurate
 
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
-|1| Size of the machine should be around 4feet*3feet*2 feet|
+|1| Size of the machine should be around 1.5feet*1.5feet*1.5 feet|
 |2| It should be built under Rs.8000|
 |3| Machine weight should be designed to handle maximum load of motor and conveyor||
 |4| Voltage and the range of components should be within safe limits|
@@ -68,11 +68,11 @@ Develop an automatic, easy-to-use and portable machine that sorts waste accurate
 
 |SL.NO|Functions|
 |-----|---------|
-|1|it should detect moisture|
-|2|it should have metallic property identification|
-|3| it should have automated material routing|
-|4|it should have real time iotdata|
-|5| capacity and level monitoring|
+|1|It should detect moisture|
+|2|It should have metallic identification property|
+|3|It should have automated material routing|
+|4|It should have real time iotdata|
+|5|Capacity and level monitoring|
 
 **PROBLEM DEFINITION VERSION 1.3**
 Develop an automatic, easy-to-use and portable machine that sorts waste accurately into wet, metal and non-metal items. It must be built on a low budget and stay compact and light enough to carry and fit in a small workspace. The machine should carry items on a conveyor, sense moisture and metal, direct each item into its own bin.
