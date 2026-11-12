@@ -68,11 +68,11 @@ Develop an automatic, easy-to-use and portable machine that sorts waste accurate
 
 |SL.NO|Functions|
 |-----|---------|
-|1|It should detect moisture|
-|2|It should have metallic identification property|
-|3|It should have automated material routing|
-|4|It should have real time iotdata|
-|5|Capacity and level monitoring|
+|1|It detects moisture|
+|2|It has metallic identification property|
+|3|Collection of everything in different compartments|
+|4|Movement of dry objects into next sorter|
+|5|Detection of object in the input hopper|
 
 **PROBLEM DEFINITION VERSION 1.3**
 Develop an automatic, easy-to-use and portable machine that sorts waste accurately into wet, metal and non-metal items. It must be built on a low budget and stay compact and light enough to carry and fit in a small workspace. The machine should carry items on a conveyor, sense moisture and metal, direct each item into its own bin.
