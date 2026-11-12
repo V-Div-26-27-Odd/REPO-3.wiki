@@ -49,7 +49,7 @@ A sorting machine is an automated or semi-automated device that separates, class
 |05|It should be portable|
 
 **PROBLEM DEFINITION VERSION 1.1**
-A waste collection facility currently sorts incoming waste manually into wet and dry categories, and further separates the dry waste into metal and non-metal items automatically. Because manual sorting is slow and inconsistent as waste volumes grow, the facility wishes to go for automating waste segregation which also makes it easier for recycling the wet waste. The objective is to design a machine that automatically segregates waste first into wet and dry categories, and then classifies the dry fraction into metal and non-metal groups, thereby reducing manual effort and improving sorting accuracy which makes it more efficient than normal manual handling. It is cost effective which makes it affordable to everyone.it is portable.
+Develop an automatic, easy-to-use and portable machine that sorts waste accurately into wet, metal and non-metal items.
 
 ## `3.4 Identify constraints`
 
@@ -62,8 +62,7 @@ A waste collection facility currently sorts incoming waste manually into wet and
 
 
 **PROBLEM DEFINITION VERSION 1.2**
-A waste collection facility currently sorts incoming waste manually into wet and dry categories, and further separates the dry waste into metal and non-metal items automatically. Because manual sorting is slow and inconsistent as waste volumes grow, the facility wishes to go for automating waste segregation which also makes it easier for recycling the wet waste. The objective is to design a machine that automatically segregates waste first into wet and dry categories, and then classifies the dry fraction into metal and non-metal groups, thereby reducing manual effort and improving sorting accuracy which makes it more efficient than normal manual handling. It is cost effective which makes it affordable to everyone.it is portable.
-The machine should be designed within a limited budget, within a compact size and weight range.
+Develop an automatic, easy-to-use and portable machine that sorts waste accurately into wet, metal and non-metal items. It must be built on a low budget and stay compact and light enough to carry and fit in a small workspace.
 
 ## `3.5 Establish Functions`
 
@@ -76,6 +75,6 @@ The machine should be designed within a limited budget, within a compact size an
 |5| capacity and level monitoring|
 
 **PROBLEM DEFINITION VERSION 1.3**
-A waste collection facility currently sorts incoming waste manually into wet and dry categories, and further separates the dry waste into metal and non-metal items automatically. Because manual sorting is slow and inconsistent as waste volumes grow, the facility wishes to go for automating waste segregation which also makes it easier for recycling the wet waste. The objective is to design a machine that automatically segregates waste first into wet and dry categories, and then classifies the dry fraction into metal and non-metal groups, thereby reducing manual effort and improving sorting accuracy which makes it more efficient than normal manual handling. It is cost effective which makes it affordable to everyone.it is portable. the  functions of this sorting machine is moisture detection, it also has metallic property identification.other major functions is automated material routing,real time iot data and capacity and level monitoring. The machine should be designed within a limited budget, within a compact size and weight range.
+Develop an automatic, easy-to-use and portable machine that sorts waste accurately into wet, metal and non-metal items. It must be built on a low budget and stay compact and light enough to carry and fit in a small workspace. The machine should carry items on a conveyor, sense moisture and metal, direct each item into its own bin.
 
 
