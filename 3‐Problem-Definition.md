@@ -34,7 +34,7 @@ A sorting machine is an automated or semi-automated device that separates, class
 |01|Weight of Machine| 2-5kg, so it is portable|
 |02|Cost|It should be built under Rs8000|
 |03|Number of sorting cycles it can withstand| Around 2,000-5000 sorting cycles|
-|04|Size of the machine| 50cm*50cm*60cm|
+|04|Size of the machine| 50cm x 50cm x 60cm|
 |05|Does the machine offer a user-friendly experience? | The overall operation of the machine is simple|
 
 
@@ -55,7 +55,7 @@ Develop an automatic, easy-to-use and portable machine that sorts waste accurate
 
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
-|1| Size of the machine should be around 1.5feet*1.5feet*1.5 feet|
+|1| Size of the machine should be around 1.5feet x 1.5feet x 1.5 feet|
 |2| It should be built under Rs.8000|
 |3| Machine weight should be designed to handle maximum load of motor and conveyor||
 |4| Voltage and the range of components should be within safe limits|
