@@ -13,7 +13,8 @@
 
 
 ## `4.3 Morphological chart`
-<img width="752" height="226" alt="jhbjk" src="https://github.com/user-attachments/assets/47fd7b61-dd35-46a1-a384-1a1f76b3cc3b" />
+<img width="2960" height="2460" alt="image" src="https://github.com/user-attachments/assets/74340258-bcf5-45cf-88c8-fb1209e93c16" />
+
 
 ## `4.4 Concept Design`
 **Design 1:**
