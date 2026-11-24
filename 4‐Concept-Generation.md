@@ -9,7 +9,8 @@
 |5|Capacity and level Monitoring|
 
 ## `4.2 FUNCTION TREE`
-<img width="602" height="359" alt="ria1" src="https://github.com/user-attachments/assets/23a91b86-acdb-4755-bc3c-2aab3e1110cc" />
+<img width="2400" height="1500" alt="image" src="https://github.com/user-attachments/assets/da30d603-7c2e-4b34-9da6-ab632a88dbfb" />
+
 
 ## `4.3 Morphological chart`
 <img width="752" height="226" alt="jhbjk" src="https://github.com/user-attachments/assets/47fd7b61-dd35-46a1-a384-1a1f76b3cc3b" />
