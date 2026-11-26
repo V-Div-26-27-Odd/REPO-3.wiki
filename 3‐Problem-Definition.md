@@ -49,7 +49,7 @@ A sorting machine is an automated or semi-automated device that separates, class
 |05|It should be portable|
 
 **PROBLEM DEFINITION VERSION 1.1**
-Develop an automatic, easy-to-use and portable machine that sorts waste accurately into wet, metal and non-metal items.
+To design an automatic, easy-to-use and portable machine that sorts the input items into wet, metal and non-metal items.
 
 ## `3.4 Identify constraints`
 
@@ -62,7 +62,7 @@ Develop an automatic, easy-to-use and portable machine that sorts waste accurate
 
 
 **PROBLEM DEFINITION VERSION 1.2**
-Develop an automatic, easy-to-use and portable machine that sorts waste accurately into wet, metal and non-metal items. It must be built on a low budget and stay compact and light enough to carry and fit in a small workspace.
+To design an automatic, easy-to-use and portable machine that sorts the input items into wet, metal and non-metal items. It must be built on a low budget and stay compact and light enough to carry and fit in a small workspace.
 
 ## `3.5 Establish Functions`
 
@@ -75,6 +75,6 @@ Develop an automatic, easy-to-use and portable machine that sorts waste accurate
 |5|Detection of object in the input hopper|
 
 **PROBLEM DEFINITION VERSION 1.3**
-Develop an automatic, easy-to-use and portable machine that sorts waste accurately into wet, metal and non-metal items. It must be built on a low budget and stay compact and light enough to carry and fit in a small workspace. The machine should carry items on a conveyor, sense moisture and metal, direct each item into its own bin.
+To design an automatic, easy-to-use and portable machine that sorts the input items into wet, metal and non-metal items. It must be built on a low budget and stay compact and light enough to carry and fit in a small workspace. The machine should carry items on a conveyor, sense moisture and metal, direct each item into its own bin.
 
 
