@@ -1,4 +1,4 @@
-## `4.1 Establishing functions`
+## *4.1 Establishing functions*
 
 |SL.NO |Functions|
 |------|---------|
@@ -8,15 +8,15 @@
 |4|Identifying IOT Data|
 |5|Capacity and level Monitoring|
 
-## `4.2 FUNCTION TREE`
+## *4.2 FUNCTION TREE*
 <img width="2400" height="1500" alt="image" src="https://github.com/user-attachments/assets/da30d603-7c2e-4b34-9da6-ab632a88dbfb" />
 
 
-## `4.3 Morphological chart`
+## *4.3 Morphological chart*
 <img width="2960" height="2460" alt="image" src="https://github.com/user-attachments/assets/74340258-bcf5-45cf-88c8-fb1209e93c16" />
 
 
-## `4.4 Concept Design`
+## *4.4 Concept Design*
 **Design 1:**
 
 
