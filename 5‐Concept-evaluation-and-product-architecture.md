@@ -1,5 +1,5 @@
 # PUGH CHART
-## `Assign Weights to the Objectives`
+## *Assign Weights to the Objectives*
 
 | Objectives | Weights |
 | :---: | --- |
@@ -10,7 +10,7 @@
 | Cost | 8 |
 ---
 
-## `Pugh Chart for Alternative Designs`
+## *Pugh Chart for Alternative Designs*
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |Design 5|
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -25,7 +25,7 @@
 
 ---
 
-## `5.1 JUSTIFICATIONS FOR SCORE GIVEN`
+## *5.1 JUSTIFICATIONS FOR SCORE GIVEN*
 | Design No. | Objective | Score Allocated | Justification for the Score |
 | :---: | :--- | :---: | :--- |
 | **1** | Automatic Segregation| 8 |It uses sensors and different type of mechancial mechanisms to identify and seperate different type of wastes. |
@@ -55,7 +55,7 @@
 ---
 
 
-## `5.2 SELECTED DESIGN`
+## *5.2 SELECTED DESIGN*
 
 <img width="688" height="551" alt="ghgh" src="https://github.com/user-attachments/assets/879245ac-b0ae-48e3-b8a2-52524274613f" />
 
@@ -70,7 +70,7 @@ MECHANISMS
 * The final item drop guide directs these non-metal items into the last bin, so every item ends up in one of three bins: wet, metal or non-metal.
 
 
-## `5.3 PRODUCT ARCHITECTURE`
+## *5.3 PRODUCT ARCHITECTURE*
 
 ### FUNCTION CLUSTERING
 
@@ -86,7 +86,7 @@ MECHANISMS
 
 ---
 
-## `5.4 INTERACTION BETWEEN SUBSYSTEMS`
+## *5.4 INTERACTION BETWEEN SUBSYSTEMS*
 
 ### Subsystem 1: Handling and Sorting Unit
 | Interaction Type | Subsystem 2 (Sensing & Control) | Subsystem 3 (Storage) | Interaction Details|
