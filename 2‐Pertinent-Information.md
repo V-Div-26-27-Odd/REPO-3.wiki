@@ -1,6 +1,6 @@
 # **Automatic Waste Sorting Machine (wet/dry and metal/non-metal)**
 
-## `What our machine does?`
+## *What our machine does?*
 
 * Our machine is a conveyor-based prototype that automatically sorts waste into three bins (wet, metal and non-metal), assisting manual sorting.
 * A 12 V DC geared motor (about 60 rpm), driven through an L298N motor driver, moves a rubber belt that carries items from the input hopper to the two sensor stations.
@@ -12,7 +12,7 @@
 * An ESP32 DevKit (3.3 V logic) reads all three sensors and controls the pusher servo, the tray servo and the belt motor using the programmed sequence. An optocoupler (or voltage divider) protects its input from the sensor’s 12 V output.
 * A 12 V, 5 A DC adaptor powers the machine, with a 12 V to 6 V buck converter (XL4015, 5 A) for the two servos. An emergency stop switch (a normally-closed push button) in the 12 V line cuts power to everything in case of a jam or hazard.
 
-## `Why we're building it?`
+## *Why we're building it?*
 * Sorting mixed waste by hand is slow, repetitive and unpleasant. At places like fruit vendors, small farms and supermarkets, the person doing it also has to handle wet, dirty items.
 * We are building a low-cost conveyor machine that sorts items into wet, metal and non-metal bins automatically, so the person only has to load the hopper and empty the bins.
 * It is aimed at small operators, so every part is chosen to be cheap and easy to replace. It uses an ESP32 DevKit controller, an HL-69 moisture sensor, an LJ18A3-8-Z/BX inductive sensor, an FC-51 IR sensor and two MG996R servos, and the cost target is to stay under ₹8,000.
@@ -21,7 +21,7 @@
 * The ESP32 firmware is written as a simple state machine, so new sorting categories (for example plastic or paper using a camera) can be added later without rebuilding the hardware.
 
 
-## `Existing similar projects (reference prototypes)`
+## *Existing similar projects (reference prototypes)*
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### **1. Metal and Non-metal segregating machine** 
