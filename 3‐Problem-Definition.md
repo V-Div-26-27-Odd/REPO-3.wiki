@@ -1,6 +1,6 @@
 <mark>Need statement:</mark>
 
-# Sorting Machine
+# **Sorting Machine**
 A sorting machine is an automated or semi-automated device that separates, classifies, or routes items (such as packages, produce, grains, or currency) based on specific criteria like size, weight, color, shape, or destination.
 
 ## *3.1 QUESTION AND ANSWER*
