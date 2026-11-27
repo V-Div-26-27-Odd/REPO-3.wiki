@@ -3,7 +3,7 @@
 # Sorting Machine
 A sorting machine is an automated or semi-automated device that separates, classifies, or routes items (such as packages, produce, grains, or currency) based on specific criteria like size, weight, color, shape, or destination.
 
-## `3.1 QUESTION AND ANSWER`
+## *3.1 QUESTION AND ANSWER*
 |SL NO|QUESTION|ANSWER|OBJECTIVE/FUNCTION/CONSTRAINT|
 |------------|------------|------------|------------|
 |01|What is the purpose of this machine?|It can automatically segregate wet,dry ,metal and non-metal items.| Objective|
@@ -28,7 +28,7 @@ A sorting machine is an automated or semi-automated device that separates, class
 |20|Why does sorting speed matter in this project ?|It determines the machine's throughput and tells how practical it is for use.|Objective|
 
 
-## `3.2 BASIC SURVEY AND REQUIREMENT`
+## *3.2 BASIC SURVEY AND REQUIREMENT*
 |SL NO| Observation from Surveys |Requirements|
 |------|-------|----------|
 |01|Weight of Machine| 2-5kg, so it is portable|
@@ -38,7 +38,7 @@ A sorting machine is an automated or semi-automated device that separates, class
 |05|Does the machine offer a user-friendly experience? | The overall operation of the machine is simple|
 
 
-## `3.3 Identifying Client's Objective`
+## *3.3 Identifying Client's Objective*
 
 |SL NO|OBJECTIVE|
 |-----|---------| 
@@ -51,7 +51,7 @@ A sorting machine is an automated or semi-automated device that separates, class
 **PROBLEM DEFINITION VERSION 1.1**
 To design an automatic, easy-to-use, and portable machine that sorts input into wet, metal, and non-metal categories.
 
-## `3.4 Identify constraints`
+## *3.4 Identify constraints*
 
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
@@ -64,7 +64,7 @@ To design an automatic, easy-to-use, and portable machine that sorts input into 
 **PROBLEM DEFINITION VERSION 1.2**
 To design an automatic, easy-to-use, and portable machine that sorts input into wet, metal, and non-metal categories. It must be built on a low budget and stay compact and light enough to carry and fit in a small workspace.
 
-## `3.5 Establish Functions`
+## *3.5 Establish Functions*
 
 |SL.NO|Functions|
 |-----|---------|
