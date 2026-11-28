@@ -28,4 +28,5 @@
 
 
 ### 3D Sketch
-<img width="777" height="502" alt="image" src="https://github.com/user-attachments/assets/c86d7b81-b3b2-438e-857f-5b981970a8fa" />
+<img width="537" height="597" alt="WhatsApp Image 2026-11-28 at 1 59 42 AM" src="https://github.com/user-attachments/assets/43d9a20f-effa-4ed9-944a-7db36dc1ef10" />
+
