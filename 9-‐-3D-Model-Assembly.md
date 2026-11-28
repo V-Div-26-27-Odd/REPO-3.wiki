@@ -20,6 +20,8 @@
 5. Conveyer Belt
 <img width="1057" height="567" alt="image" src="https://github.com/user-attachments/assets/735319f6-7053-404b-84b2-39d6014cad4f" />
 
+6. Generic capacitive soil moisture sensor V2.0
+<img width="1325" height="478" alt="image" src="https://github.com/user-attachments/assets/f0dab737-928b-419c-bd28-1b9905d16ea5" />
 
 
 ### Assembly of the model
