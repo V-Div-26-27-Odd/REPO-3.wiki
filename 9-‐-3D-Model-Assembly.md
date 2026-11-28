@@ -19,13 +19,11 @@
 
 ### Assembly of the model
 
-<img width="1017" height="732" alt="image" src="https://github.com/user-attachments/assets/3fdc9661-f0b5-410a-93d9-b074e56329d9" />
-<img width="1017" height="732" alt="image" src="https://github.com/user-attachments/assets/f80515e4-6e01-4803-a22d-c9e122aec26d" />
-<img width="1045" height="768" alt="image" src="https://github.com/user-attachments/assets/6cb831d7-9b78-4449-8da8-4150327a2e0d" />
-<img width="782" height="636" alt="image" src="https://github.com/user-attachments/assets/a5ddaf8d-3b65-4f33-912d-f8dbecbd8369" />
-<img width="782" height="636" alt="image" src="https://github.com/user-attachments/assets/7376f3c0-73c7-4c4a-ba61-dd765d3f4fac" />
-<img width="1045" height="768" alt="image" src="https://github.com/user-attachments/assets/64e9f9e3-3994-42ec-a772-023954c7f20e" />
-<img width="1012" height="608" alt="image" src="https://github.com/user-attachments/assets/9eac0016-8c19-488e-8182-69984bf01e35" />
+<img width="787" height="742" alt="WhatsApp Image 2026-11-28 at 8 08 51 AM" src="https://github.com/user-attachments/assets/1ed21af4-ce6e-4473-b706-234c15b41805" />
+<img width="795" height="649" alt="WhatsApp Image 2026-11-28 at 8 07 35 AM" src="https://github.com/user-attachments/assets/2eca34a9-3aed-47b5-ba5f-c0c12f9d8895" />
+<img width="650" height="641" alt="WhatsApp Image 2026-11-28 at 8 09 31 AM" src="https://github.com/user-attachments/assets/4fa77a56-8a4b-499c-8f43-49411e35cc44" />
+<img width="886" height="722" alt="WhatsApp Image 2026-11-28 at 8 14 09 AM" src="https://github.com/user-attachments/assets/6e64ef5e-6395-40d6-b5f9-9371f6c360b1" />
+
 
 
 
