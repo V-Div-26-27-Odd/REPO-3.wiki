@@ -2,19 +2,24 @@
 
 ### Components
 1. HC-R04 Ultrasonic Distance Sensor
-<img width="263" height="216" alt="WhatsApp Image 2026-11-24 at 11 53 33 AM" src="https://github.com/user-attachments/assets/16a9a8a5-c21f-4a5f-8d8f-15b9580839df" />
+<img width="796" height="522" alt="image" src="https://github.com/user-attachments/assets/cbc31851-89e1-45d2-92fd-34b898abeec0" />
+
 
 2. LJC18A3-B-Z/BX-M18 Inductive Proximity Sensor 
-<img width="566" height="457" alt="WhatsApp Image 2026-11-24 at 11 52 35 AM" src="https://github.com/user-attachments/assets/bb733863-2644-4ee4-a6a4-08a06b0c62c6" />
+<img width="1116" height="592" alt="image" src="https://github.com/user-attachments/assets/161b2b81-9ebc-4bba-b42e-537183df9f2f" />
+
 
 3. DC Motor (60 rpm)
-<img width="312" height="217" alt="WhatsApp Image 2026-11-24 at 11 54 12 AM" src="https://github.com/user-attachments/assets/1f124834-3393-4bad-bb75-cf092a84d7b2" />
+<img width="830" height="425" alt="image" src="https://github.com/user-attachments/assets/9b00893a-c791-4f73-9c96-2c57eb07abb6" />
+
 
 4. MG995 Metal Gear Servo Motor
-<img width="315" height="252" alt="WhatsApp Image 2026-11-24 at 11 55 02 AM" src="https://github.com/user-attachments/assets/39b98e8b-96c2-4a9e-b7bd-07decbd21b38" />
+<img width="487" height="441" alt="image" src="https://github.com/user-attachments/assets/3fc31025-0e2b-45e6-bef1-bde786d33a60" />
+
 
 5. Conveyer Belt
-<img width="910" height="562" alt="WhatsApp Image 2026-11-24 at 11 54 49 AM" src="https://github.com/user-attachments/assets/6f1294f7-1528-4544-a21c-a7fcb01a66f8" />
+<img width="1057" height="567" alt="image" src="https://github.com/user-attachments/assets/735319f6-7053-404b-84b2-39d6014cad4f" />
+
 
 
 ### Assembly of the model
